@@ -1,0 +1,6 @@
+id=maxguard
+name=MaxGuard
+version=v0.0.1-phase0
+versionCode=1
+author=0mdmiraj1-dev
+description=Systemless keyword network firewall (Phase 0 skeleton: does nothing at boot. Tap Action to run the device check.)
